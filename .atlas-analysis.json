@@ -1,0 +1,100 @@
+{
+  "projectType": "saas",
+  "projectName": "User Management System",
+  "projectDescription": "Full-stack user management application built with .NET 8, Angular 20, and SQL Server featuring JWT authentication and CRUD operations",
+  "theme": "linden",
+  "primaryColor": "#512BD4",
+  "lightColor": "#7C5CDB",
+  "darkColor": "#3E1FA8",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/authentication",
+              "features/user-management",
+              "features/security"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/docker",
+              "deployment/local-setup",
+              "deployment/configuration"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api/overview",
+              "api/authentication",
+              "api/users"
+            ]
+          },
+          {
+            "group": "Data Models",
+            "pages": [
+              "api/models/user",
+              "api/models/auth"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Architecture",
+        "groups": [
+          {
+            "group": "Backend",
+            "pages": [
+              "architecture/backend-overview",
+              "architecture/clean-architecture",
+              "architecture/database"
+            ]
+          },
+          {
+            "group": "Frontend",
+            "pages": [
+              "architecture/frontend-overview",
+              "architecture/components"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "JWT-based authentication and authorization",
+    "Complete CRUD operations for user management",
+    "Clean Architecture with CQRS pattern using MediatR",
+    "Angular 20 SPA with standalone components",
+    "Docker containerization with docker-compose",
+    "RESTful API with Swagger documentation",
+    "Secure password hashing with BCrypt",
+    "SQLite/SQL Server database support"
+  ],
+  "publicApiSurface": [
+    "POST /api/auth/login",
+    "POST /api/auth/register",
+    "GET /api/users",
+    "GET /api/users/{id}",
+    "POST /api/users",
+    "PUT /api/users/{id}",
+    "DELETE /api/users/{id}"
+  ]
+}
